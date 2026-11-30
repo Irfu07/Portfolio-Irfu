@@ -296,7 +296,7 @@ section h2::after {
 }
 
 #contact a {
-    color: #1104a2;            /* Primary green text */
+    color: #2917e8;            /* Primary green text */
     text-decoration: none;     /* Removes underline */
     font-weight: 600;          /* Semi-bold */
     transition: all 0.3s ease; /* Smooth transition */
@@ -306,9 +306,9 @@ section h2::after {
 }
 
 #contact a:hover {
-    background-color: #163da0; /* Primary green background */
+    background-color: #4779f7; /* Primary green background */
     color: #fafafa;            /* Secondary foreground (light text) on hover */
-    transform: scale(1.05);    /* Slightly larger */
+    transform: scale(0.9);    /* Slightly larger */
     box-shadow: 0 5px 15px rgba(30, 1, 172, 0.4); /* Green glow */
 }
 
